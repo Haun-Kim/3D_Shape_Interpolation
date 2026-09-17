@@ -1,0 +1,31 @@
+name: shapeinterp
+channels:
+  - conda-forge
+dependencies:
+  # ---- 필수 ----
+  - python=3.12
+  - numpy>=2.0
+  - scipy>=1.14
+  - plyfile              # FAUST PLY. read_ply의 우선 경로
+  - h5py                 # DFAUST hdf5
+
+  # ---- 3단계 희소 솔버 (conda를 쓰는 진짜 이유) ----
+  # scikit-sparse는 SuiteSparse C 라이브러리 헤더가 필요해서 pip로는 빌드가 깨진다.
+  # conda-forge는 suitesparse 바이너리를 같이 깔아주므로 여기서만 깔끔하게 된다.
+  - suitesparse
+  - scikit-sparse
+
+  # ---- 실험/작도 ----
+  - matplotlib           # 왜곡 에너지 곡선, 타이밍 그래프
+  - pytest               # 검증 게이트 러너
+  - tqdm
+
+  # ---- 선택 ----
+  # - numba                # 4단계 BFS 가속. 목표 규모에선 불필요
+  # - meshio               # OBJ/VTK 등 범용 메쉬 I/O
+
+  - pip
+  - pip:
+      # conda-forge 버전이 낡았거나 없는 것들. PyPI 휠이 최신이다.
+      - libigl>=2.6      # cotmatrix, grad, harmonic, min_quad_with_fixed
+      - polyscope>=2.6   # 뷰어. 5단계 영역 선택 UI에 필요
