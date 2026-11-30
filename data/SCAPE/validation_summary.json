@@ -1,0 +1,722 @@
+{
+  "dataset": "SCAPE",
+  "meshes": 71,
+  "vertices_per_mesh": 12500,
+  "triangles_per_mesh": 24998,
+  "reference_mesh": "mesh000.off",
+  "preparation": "Preserve all original vertex coordinates and indices; use the first mesh's faces for all poses. No correspondence estimation or vertex resampling.",
+  "common_connectivity_verified": true,
+  "coordinates_and_order_preserved": true,
+  "files": [
+    {
+      "filename": "mesh000.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "3e3c2c920d511465da7ec7878410002ff4e78d041da6b106f402cc5217a14050",
+      "prepared_sha256": "90c60954024c473cc238ddb54d5bd6737e09c9bed9b0217f4f7d3164d4d03ed7",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": true
+    },
+    {
+      "filename": "mesh001.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "e63717bbeeadca274aa03c5d29c41f57835fbbb3c49a25b73a5f896601bf330d",
+      "prepared_sha256": "4d39a98bae876f34145ad33b5df0670202dec5c5107574033ddc072fc71d9eea",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh002.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "016843420ac30e06c0b0c346ea80bf0e370fb92a6284da9099a762d1928fc931",
+      "prepared_sha256": "6714dec832becd5342b99e04e650dee84ed8f0ab76f5cd1dafca27cb8a51815d",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh003.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "3887167c4005610e9fe0e91d6f61398b04df142dfb94cddc0b14c89e060134e1",
+      "prepared_sha256": "a8942ca4314e71beae4bd42f06d3e3a848c46cd1c6bdad81cca28e0266153f42",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh004.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "76b553ff2e0b74dde907270580304c94fab5fda13e70003304d18cb639de1f88",
+      "prepared_sha256": "4960037bdcbdbbedd09cf7e3f550d274b19f8aa415c87d7fb213d17e29cf39d9",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh005.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "d3e09dc5740c809dbfdb056054e05071e98823bd33a354b7bde541761e377735",
+      "prepared_sha256": "18d70f198dbc8a85e328a26357bdd8a3b00d80263fc2233cb303eda0d099ce2a",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh006.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "7538a295648f035ffd67eb34f4fcebc5c6c17e14faf65a2e1288ceae9d30470e",
+      "prepared_sha256": "cf30ac00dfe9dad0d7fdaa7d701cfc74826aff3630016205ab24dc15edf9dd34",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh007.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "b7ff364e3de4ae3bae55a4a5b11c4355ae11898fa167dca0fb9915700ef7cbf3",
+      "prepared_sha256": "fcacb8b86835a84c0f0bc6aa7f8d99d1c0f630ea2b9255315c9f1ed3bcf1b436",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh008.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "bde08cd1e641dc0bc2a1f6ce3bd38f687ba4e7a497eb240f9c5dc18478aae086",
+      "prepared_sha256": "2d047d57a14abea32c3d9a5a9f357b7a24506553993953a2ed9959e38e4d2589",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh009.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "55f8a5c94510255b926a175bb33f69139b633b9484ae33a89b0a3d1ec14024ad",
+      "prepared_sha256": "a391a75626afa492faf4c5049e9f8afa44c158c84e4dace62e92b9c427b178f2",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh010.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "a52a98aec0de3eb05f8b74346dd22fc27f7156a73da5dfb913ec7bd198a55723",
+      "prepared_sha256": "d9ac5d95fe1a1a69204225c31717b30eae3a05a5219528099f6f0f67f0786534",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh011.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "7dc0dbcf372af838aa8855a026f949eed686a2a504d3fb98324354dd1f707fe1",
+      "prepared_sha256": "c8b1b164e59a69cb10ce8718b2526ecacb64c54404c3545aee6b13e33750984f",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh012.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "147f255731ecd47f348a4364be2a7c2a4cad932f13101b196fb25d82abe00ccf",
+      "prepared_sha256": "5571a4bf8d9766812206d750e4a7f1f5e94f192f766b5a0b0169f4f43ef7a894",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh013.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "69f3d5d0b84103467b83111cb08bb92a55aacaa72f3a723b4a6bf908cf7d7d4b",
+      "prepared_sha256": "b364f12447ab373286fd17b02439e25c214c373e395a6f58289b26a4251a7c2b",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh014.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "80a7c203e307166ddf6b42eb0a7367d1aa95f5b2f9b71f6d64c5885ef1cd5ce2",
+      "prepared_sha256": "be7787f592a81ed315723565dc9fdcbacd8eff0acbf1fd10d0f4f56bd1b23232",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh015.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "b15aac13278223bd9025f957ad9b153fe10d8663aa83012d25705b97a3883fd0",
+      "prepared_sha256": "3ff24bf51351a57ec1790d8d29ca34da6b417b2c9d2b6d700a5a8fca553073a7",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh016.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "e2035ef1d31bbb74d553f774ec44cd172ecb4b0d721e3fc248591ea951bb0a6c",
+      "prepared_sha256": "1c9c1a4fedb3c17163044685e586d25e4df9db1953dd695094185b58ab787bf9",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh017.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "b5b89f2071c43f839aff41ee3b13ec7a9987f5e642ef5a412f07a40151a9773c",
+      "prepared_sha256": "67d7a17451b03a032c94d2024dfd107efa1102dbf4cdbed79b480b2191661f68",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh018.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "f2b1b01641bbc6b7b4601b729218db5dfc94e8ba241151db8898e7c10030f0e3",
+      "prepared_sha256": "53dc062686e131fe416cd5e10a5167ebce6b729195972d196a45c1119aea0e11",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh019.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "e41f956ed43d7e031c82bd80d5d23db710f406f66e907918d9b7656789388833",
+      "prepared_sha256": "360d3f3e1c03398b4e9ace802735112b81af490e4c46b9c2a93635f3ef5f0c5a",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh020.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "c93c894102c9f275d37b5b8e44b82b16a6fdebe3535f7995884f8b20f52304f8",
+      "prepared_sha256": "8a15d83c5e6ab4bb319d55833a0e381036b97499dddc194e706cf960a9b80027",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh021.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "f18387c6236c956cd782e32644bf692c4b2db2eb894bf50c4bf503a9680cacd7",
+      "prepared_sha256": "c097f48b3e100695f4a53de405d3b039d8be1d2aa3db51707b53f02e7a866cdf",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh022.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "ab4c46a406e2dd43178beb418d3ab398f3309d36a0397b4a7f5e61f7fb89e330",
+      "prepared_sha256": "483aa882262b1439c6520a2babcf55cb92a5ad9813e0b5f66440725ff394dc02",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh023.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "8013c1a37c02a31e917d1e655e10dcb0fc4762040a8cd8d0f3624f183bdd3513",
+      "prepared_sha256": "5da4e3427d94e2d134635445ae64cf336470188c6bf18f63e94bf42328c00249",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh024.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "e7e1da31030c3fac75cf486bb217600a07aa225eb781f2ace2f75f573e01ce51",
+      "prepared_sha256": "20f33a8bee4fae6c4193dd3ffa84c94a97549085ceb249173fbfea64854dd43b",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh025.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "5e551aab592a2393b7e94181e081b633aa79db4087e5a92fbcc9576e1b128f48",
+      "prepared_sha256": "d10c1516f3348cdcfef761d92c202be4ae0b13afb4572529d47578e56ef07892",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh026.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "a2d584f340d91be41abbbc1ba1fbab75cc018bb2cfc6f73effc51aa33279c721",
+      "prepared_sha256": "c0e57fc3f64218ff5f30fafa0d2998045d7220422ffe807564229500451812d3",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh027.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "3f12335440c46139837eff92d537740ee66bb18501a46c11f8f505325504f161",
+      "prepared_sha256": "86c89f904c8262a1d88e31f56d94754240de948c79a790bb00036f0e6f85dd9b",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh028.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "3fd4ed57626b5f2977a9c832542a6239039d79658482a8b795c11a57c5894f33",
+      "prepared_sha256": "2715397017d5e6d48ef604b524083211ce315af6ec340da89c65ded409132da7",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh029.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "f8a60eb367afd891c98faf7146f4f7469e10ba572f1da77ef6440b3f5a3e01da",
+      "prepared_sha256": "5e523c94147023054a59bf42f2bc846ff1e41fd1139f1e67f455982181359bda",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh030.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "09f916873877c998e63932c045bc8c7b452583f05ff98ca431ba640aab884721",
+      "prepared_sha256": "f782930a4a25d7f077144277a83fca4b0e2fb8b2712329819a34301b05a4f2e0",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh031.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "6c7ef483984eeb0a1d8b748afd620d0a6177992ea2d31c44e9d7b0af54675396",
+      "prepared_sha256": "b638015dc992bb48f63910a7550f0a88d4c00debec266251670601ee314f409a",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh032.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "9eff11f189a471e3c85ab83b3101ea522953ca2da2aedaa817b9b9c3a1d9eabf",
+      "prepared_sha256": "a17e831702e1df510d4c2b162c90f709de35d2cc8906c5a51d4af1f30e3bdf5c",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh033.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "e69ae982b03e78bea24c58c649012733bb3cfdee35cf1e95209d4c7972f64c79",
+      "prepared_sha256": "69cb9e8240d896c0f920a85cae0e91756a8ff9b80a29fc4354250989812c63dd",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh034.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "58a6a210150263a1dedb9813613e5717b8eb99464c70072d17372131fcbdff91",
+      "prepared_sha256": "294d4ef481f65ec659365bf53495655acd2ccdbdb64dcdf2ee51a87ecbd58457",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh035.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "050fabdac35e8f748ef21416bb6fa69d695d2de5cf9aef741bab4482086a9fae",
+      "prepared_sha256": "73991b7afee4a7874636fc21d93b0aa479662107f3497eda1baab543ad06609b",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh036.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "0203185339208c39c5fb39ef975a1b8659d055cd6e5cd52c427e7f8f842f35da",
+      "prepared_sha256": "32bc493724114c8b70dc668380086a466fb62e95aaa4f131a474bca2aecfc85b",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh037.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "cdc22f0f77952df5515f3da66d960b41a0c4c9a7945a1d5890c3b85c2aaa8d09",
+      "prepared_sha256": "f3b6eb4882d61791b7803e0883915a1b4ef108de502ea3a8479d30df52d58666",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh038.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "c2ae1da28f5e420226897b8e9aa9b498201ebd704b0bbb93e88188918a2a8c60",
+      "prepared_sha256": "b77a86ca0ee4e88e24d957c0dc147308377b04e492ca6f3b18a745d27dba119c",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh039.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "1cd42533ba134ccab8f8162be9a7eab8e1ef237ab4cdc3dbea169e2b03b8c7ef",
+      "prepared_sha256": "dd2e9b7b2a194dfbd65307fc58ea0791c4ffbafd2cc86f7a13860f82a840a4a0",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh040.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "f46ccf86c04f8c00274d2f74fc0c20930edc5f66648e440fa48da8958e076698",
+      "prepared_sha256": "ae891b1695ae63201e1b979f48d4328d1860f03f975d0311844882c40b40ea15",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh041.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "9f2e05c0238a2037587dd343f6099c248aac721ec59d9f0778fb09fcb7b18043",
+      "prepared_sha256": "b44aa2f8d041dbde8cbe2ca5152b144f83d314df210a4d7c613144dced507e56",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh042.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "697e11c94502ea6796eb8f99fec30feda4aa299ef29ecd9583f781bfb2544fd0",
+      "prepared_sha256": "0ba254e2eef7450c1a0365fc8a1b7363cef39c5a9434268d64412457c1f98d22",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh043.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "8fe8bacdf6238b9603175c547f3877db01c2ef4bab7d76e2bdd90efb3313db2e",
+      "prepared_sha256": "e4dc46f80740fc27d0e2e5c762ac7a9a757ed2aac1d3975b47957588113bf283",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh044.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "928fd1d252699a44e0954fd5a7e764b051a17ce6e690dd91fd176f56149e6310",
+      "prepared_sha256": "7a4012818c8d1d2d720ac8913af9ddee92adfd589672b29e5343448fb7487edd",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh045.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "e559f630674d75c64cd316d2aaec0a2f89131c7e92d020fa0d30c2e3d96e3fe6",
+      "prepared_sha256": "48c372d6e33f9391e2c818f7ab9aa7500c0c19dff6e171969e7c2184d409715e",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh046.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "3e9ec9f304bb2b04500a6023cb6f782053ae9ab95e98d90672a968c963a3189d",
+      "prepared_sha256": "36b05b2ecf9705465a220abe77761940ba640b8ae044b1a6ad66fbeef3a8e176",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh047.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "d99c8344e8fc18bebcef808f72cf5c07ce392768f9c20c2280219b67dd807fb3",
+      "prepared_sha256": "f1b0456d35a7d47510b859e728373868e30355b0408214cca40adb04c9c04d84",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh048.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "035e41e72c2dbb5d57d141e30090427052653fbdd15022a2be506c3f76139c95",
+      "prepared_sha256": "9123f1bbb26bd3a31780411b1c24374e7474c9786360e9cdbf8b2a17d6a62258",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh049.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "f96f80318f3621c893cd1442f430c19f3e66df92401ea3445f933f720720ca4d",
+      "prepared_sha256": "8d9b55a83107ca7612789b9b8cf7ffdd8cf4eb39fdb4fc9ae1bd61d0e8a35ed6",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh050.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "8ef027edfa794333b7d9a268207ebfcbd162f82f6d0674f971096c2ecf0a8e78",
+      "prepared_sha256": "d16eba2875c64623a8ca2d09ad4320f9f54bf4f75b2888f81299f07fd89969f4",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh052.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "2b4b04ebb831683d1635e2f9ed97d31017330cf7b6d014c8984c7b2dbc5e2156",
+      "prepared_sha256": "b94a2644b15207e3bf7d3ee8508a1641b071d67218fc4fd8c7d31081ad603471",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh053.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "4b8d7bace7d4b5ef371b3f1b99cc88fe5e290a6038ca81818b0c200a740ebe8b",
+      "prepared_sha256": "fbffc21e92b61368ba9cff05025c9c3d49aae67749aa4db5748fcdbb66c35838",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh054.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "79fba18c830bf577abad498e6516dfde7c8bfb290f68c4b624b5691d7b54eed6",
+      "prepared_sha256": "fe622f51b1b240255320272cb8d38778615b7831167b1f36c17467d036286f01",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh055.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "a3b0105f1fc49d68a8b79d6433f4e10d7d418699c3218dba3a310620d022db5a",
+      "prepared_sha256": "0df688a37e0a374739034ec58929167259fd1ad0d74da2c61fe2abb88f2a2f88",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh056.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "27b4e53a77ab6e67364e45b9e6da79312c3d67f2862cb4de084af875f82b5958",
+      "prepared_sha256": "f36562d50bedf7d9cef68e3263adb33c62b64f6bd1ce06008b9057af45382e2c",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh057.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "fc432393facf6c578f56b1e7c2ee228980170914842e1e02695adec0b9e4239f",
+      "prepared_sha256": "38bb9c69b9e58e3ef3a0441d3936383edf6a7b0ca5c92cbfaf0fa16bbd553305",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh058.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "f8c7964cfe4502456458bf7301ac2935717edfc9298369cf702b6a35c9ac87b1",
+      "prepared_sha256": "75b807d77c247ecb7eaad26e4787aa477d971ed4b7b5bda29539625db8c0d8ae",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh059.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "09637e072bc0b870df12a2ba6cee481bcf24edf787d58e5e8fe95b31d5ec6def",
+      "prepared_sha256": "681147df32011d3773944f2164d3faaf5a9b5a73868af115881334a88d01fef6",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh060.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "5f04827be6912557728a88485943d7b3f3bd9765c381e95b7e447544368bccd6",
+      "prepared_sha256": "76afe08308cdd2d9eb6c86a47b1071b7fa50ac287f663cd4e48c56950ea3100d",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh061.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "822b34bfdc21d69e51f75e9f284e135b9e8c6b4f61f180a74191cb3543ceed9c",
+      "prepared_sha256": "e978619625b7f0a0285600e180056e4d48ff5f496cb97b4670fbc1b9879e0f21",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh062.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "9385028c4fa5e8625ba4dc486236c67cdcc398f3e5b46606d6e112df0424bee6",
+      "prepared_sha256": "8635ae7b076edbcaf44b9d966e487bc7f43247dd1e467c00ceeb3ec1de5918b9",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh063.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "92b91eb7154436a38cf5a7f0d8daefc970d0c7edad9a0d3602c72aa87accb084",
+      "prepared_sha256": "c57f6c38aa827f886b861c7fb239cbf33763f95dcdda361e8a43a0b842d43665",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh064.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "4ddb3e4aeebfb2a805fda96b325834603be91ca3ac4c0108bc73f67c9a2a3e6b",
+      "prepared_sha256": "77581a8d9acffa56ce7202439250ee86a27dbaaf171b97b5c0bd3df2d8b865f2",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh065.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "abba8b9f1ac19c05517914daf8406752da580a58ce6f0870b3513eaa42add655",
+      "prepared_sha256": "15254c16354b445e1f4fc1facfebf11d19400748476377298cdd9b77e055e08e",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh066.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "3b20de5f4fc2acf30693a368358d7a8975d0fdefed14dbfde21107f3e25cab6c",
+      "prepared_sha256": "436fa08fdcabd1ed18f0c4ea9344382c0d35229b8a2f66b58563c6db2c86cc54",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh067.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "63a394f5e94940fa39c59a7b24bfdd82108a1c13bb66c5919165d39bb3825f89",
+      "prepared_sha256": "b76af628b34d45a02b8d76667fc3cf6bbe50b022354d5a7d79c8007ebae720ad",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh068.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "f4e61cf2bf116b2f3a0db3b75af6fd708dc9fd36ea50c85114dc80500234ff0f",
+      "prepared_sha256": "fc260609715cdcdb75ae675b56ae733cc2333ba3a8d4d82f913a02020ebcbeff",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh069.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "d8486e34da25b82988931d773375a3527016a19dff041348bced4541337b278d",
+      "prepared_sha256": "f958cd49b228a180b90cb5285550bc35b68002822c2d4e4d3662dd4280362e51",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh070.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "bb86d03e5b72e4bb8e3aa7b046b6096ba955a3f06f93b8dec371d0e19cb0b61d",
+      "prepared_sha256": "7be493418c3035a40918c1d6b25f9e2c3f9ca74f7a88117324922340efc8c9f5",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    },
+    {
+      "filename": "mesh071.off",
+      "vertices": 12500,
+      "triangles": 24998,
+      "original_sha256": "7caecefc46e1ce40881286030a44459c04fe00eedc701d52df4cef631ec8fe19",
+      "prepared_sha256": "e6063d705041412f3a5d79565a9c2e5f9ee37cd9b1460ceb30a3a875151513a2",
+      "vertex_coordinates_identical": true,
+      "vertex_order_preserved": true,
+      "original_faces_identical": false
+    }
+  ]
+}

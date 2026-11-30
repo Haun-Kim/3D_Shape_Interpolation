@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "starlab-mesh-interpolation"
+dynamic = ["version"]
+description = "Global 3D mesh interpolation with known vertex correspondence"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.0", "scipy>=1.14", "Pillow>=10", "matplotlib>=3.8", "trimesh>=5.1,<6"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+io = ["h5py"]
+registration = ["libigl>=2.6"]  # meshinterp.correspondence (non-rigid registration)
+ui = ["polyscope>=2.6,<3"]
+dev = ["pytest>=8", "ruff>=0.17"]
+
+[project.scripts]
+mesh-interpolate = "meshinterp.cli:entrypoint"
+
+[tool.setuptools.packages.find]
+include = ["meshinterp*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "meshinterp._version.__version__"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"tools/registration/*.py" = ["E402"]

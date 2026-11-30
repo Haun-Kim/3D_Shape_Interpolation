@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+out/
+.polyscope.ini
+imgui.ini
+
+.ruff_cache/
+
+# Research datasets (research-only licenses; fetched by tools or accredited_test/prepare_data.py)
+data/TOSCA/off/
+data/TOSCA/raw/
+data/SCAPE/off/
+data/SCAPE/raw/
+*.part
+
+# Application forms with personal contact details
+*.hwp
+
+# Internal documents: research plan, registration paperwork, test application drafts
+docs/references/
+docs/registration/
+docs/accredited_test/
+docs/interpolation_design.md
+tools/registration/build_documents.py
+tools/registration/build_figures.py
+tools/registration/build_steps.py
+tools/registration/package_review.py
+tools/registration/package_source.py
+tools/registration/ptms_content.py

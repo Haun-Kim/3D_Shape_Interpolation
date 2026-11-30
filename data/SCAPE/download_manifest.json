@@ -1,0 +1,507 @@
+{
+  "dataset": "SCAPE",
+  "repository": "https://github.com/fbernardpi/becos-code",
+  "directory": "data/SCAPE/Meshes",
+  "commit": "56985518904251bb0da84288516c24b5078d9854",
+  "downloaded_at": "2026-11-18T03:07:45.489237+00:00",
+  "meshes": 71,
+  "files": [
+    {
+      "filename": "mesh000.off",
+      "bytes": 784801,
+      "git_blob_sha1": "7524932d181ff8abdf2f6bb2ce993db147f5ca5d",
+      "sha256": "3e3c2c920d511465da7ec7878410002ff4e78d041da6b106f402cc5217a14050",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh000.off"
+    },
+    {
+      "filename": "mesh001.off",
+      "bytes": 782249,
+      "git_blob_sha1": "eebb2273f59c85d11f3446e9da29f44e2cac20ec",
+      "sha256": "e63717bbeeadca274aa03c5d29c41f57835fbbb3c49a25b73a5f896601bf330d",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh001.off"
+    },
+    {
+      "filename": "mesh002.off",
+      "bytes": 782777,
+      "git_blob_sha1": "11805722dd89804f7c52e5cd36a03fe771a4c426",
+      "sha256": "016843420ac30e06c0b0c346ea80bf0e370fb92a6284da9099a762d1928fc931",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh002.off"
+    },
+    {
+      "filename": "mesh003.off",
+      "bytes": 780577,
+      "git_blob_sha1": "b8a127c428026424137f5a32300467e2fb1d209b",
+      "sha256": "3887167c4005610e9fe0e91d6f61398b04df142dfb94cddc0b14c89e060134e1",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh003.off"
+    },
+    {
+      "filename": "mesh004.off",
+      "bytes": 781547,
+      "git_blob_sha1": "06cf9d1ec04f82b7fbd1abe0738f392019b345d5",
+      "sha256": "76b553ff2e0b74dde907270580304c94fab5fda13e70003304d18cb639de1f88",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh004.off"
+    },
+    {
+      "filename": "mesh005.off",
+      "bytes": 787646,
+      "git_blob_sha1": "c809b830c5a17e3cd8cb9a7abf5925d5a77d065a",
+      "sha256": "d3e09dc5740c809dbfdb056054e05071e98823bd33a354b7bde541761e377735",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh005.off"
+    },
+    {
+      "filename": "mesh006.off",
+      "bytes": 788340,
+      "git_blob_sha1": "40c8104b66da48f0515166aba4fb35ef1c54b7d0",
+      "sha256": "7538a295648f035ffd67eb34f4fcebc5c6c17e14faf65a2e1288ceae9d30470e",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh006.off"
+    },
+    {
+      "filename": "mesh007.off",
+      "bytes": 789850,
+      "git_blob_sha1": "16734be83d67fe32301ad0923de435aaa7b79882",
+      "sha256": "b7ff364e3de4ae3bae55a4a5b11c4355ae11898fa167dca0fb9915700ef7cbf3",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh007.off"
+    },
+    {
+      "filename": "mesh008.off",
+      "bytes": 788644,
+      "git_blob_sha1": "3aae2433de2cb9727b6c9ff60b24f975b3f23e41",
+      "sha256": "bde08cd1e641dc0bc2a1f6ce3bd38f687ba4e7a497eb240f9c5dc18478aae086",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh008.off"
+    },
+    {
+      "filename": "mesh009.off",
+      "bytes": 789573,
+      "git_blob_sha1": "59fc84f11c764d9412aa1ab5f8a50346581418e4",
+      "sha256": "55f8a5c94510255b926a175bb33f69139b633b9484ae33a89b0a3d1ec14024ad",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh009.off"
+    },
+    {
+      "filename": "mesh010.off",
+      "bytes": 790787,
+      "git_blob_sha1": "dc3d3174573b01828666b2a91d8116b45443ad1f",
+      "sha256": "a52a98aec0de3eb05f8b74346dd22fc27f7156a73da5dfb913ec7bd198a55723",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh010.off"
+    },
+    {
+      "filename": "mesh011.off",
+      "bytes": 784341,
+      "git_blob_sha1": "090c3e5c940622a132afea6ada4548e3d0c530f4",
+      "sha256": "7dc0dbcf372af838aa8855a026f949eed686a2a504d3fb98324354dd1f707fe1",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh011.off"
+    },
+    {
+      "filename": "mesh012.off",
+      "bytes": 788912,
+      "git_blob_sha1": "6e6890b313fb7c4fdebc5535b8abbf3157d1bae2",
+      "sha256": "147f255731ecd47f348a4364be2a7c2a4cad932f13101b196fb25d82abe00ccf",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh012.off"
+    },
+    {
+      "filename": "mesh013.off",
+      "bytes": 782776,
+      "git_blob_sha1": "7af0f9d19ce12d274a9408179c1afd9406d8c2ed",
+      "sha256": "69f3d5d0b84103467b83111cb08bb92a55aacaa72f3a723b4a6bf908cf7d7d4b",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh013.off"
+    },
+    {
+      "filename": "mesh014.off",
+      "bytes": 785028,
+      "git_blob_sha1": "47bd50c4b0631bf152d7d3cbe9a09355a959e9e5",
+      "sha256": "80a7c203e307166ddf6b42eb0a7367d1aa95f5b2f9b71f6d64c5885ef1cd5ce2",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh014.off"
+    },
+    {
+      "filename": "mesh015.off",
+      "bytes": 786065,
+      "git_blob_sha1": "3ffc148c49f03bc5a8ef6e6007eec37f2215def2",
+      "sha256": "b15aac13278223bd9025f957ad9b153fe10d8663aa83012d25705b97a3883fd0",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh015.off"
+    },
+    {
+      "filename": "mesh016.off",
+      "bytes": 778855,
+      "git_blob_sha1": "35e2c269090338e9e4c2287ce9cdbe1e4eda8cd9",
+      "sha256": "e2035ef1d31bbb74d553f774ec44cd172ecb4b0d721e3fc248591ea951bb0a6c",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh016.off"
+    },
+    {
+      "filename": "mesh017.off",
+      "bytes": 781387,
+      "git_blob_sha1": "e505c976dee034b802ab14b8b946df8600a013ab",
+      "sha256": "b5b89f2071c43f839aff41ee3b13ec7a9987f5e642ef5a412f07a40151a9773c",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh017.off"
+    },
+    {
+      "filename": "mesh018.off",
+      "bytes": 792740,
+      "git_blob_sha1": "d052a6f8c9730f6e2818c47cf7a0ed58eb753be9",
+      "sha256": "f2b1b01641bbc6b7b4601b729218db5dfc94e8ba241151db8898e7c10030f0e3",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh018.off"
+    },
+    {
+      "filename": "mesh019.off",
+      "bytes": 787050,
+      "git_blob_sha1": "7cf8d0bfb590c3ceebcbbdbcec7569caa6aafdd0",
+      "sha256": "e41f956ed43d7e031c82bd80d5d23db710f406f66e907918d9b7656789388833",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh019.off"
+    },
+    {
+      "filename": "mesh020.off",
+      "bytes": 785040,
+      "git_blob_sha1": "3177b67f5ffc8b5cb418168515a64f49109992d2",
+      "sha256": "c93c894102c9f275d37b5b8e44b82b16a6fdebe3535f7995884f8b20f52304f8",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh020.off"
+    },
+    {
+      "filename": "mesh021.off",
+      "bytes": 782119,
+      "git_blob_sha1": "e9713023dc8ebbba7cff74170443adbece6842b0",
+      "sha256": "f18387c6236c956cd782e32644bf692c4b2db2eb894bf50c4bf503a9680cacd7",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh021.off"
+    },
+    {
+      "filename": "mesh022.off",
+      "bytes": 787050,
+      "git_blob_sha1": "ab3a7d57b2e2e4d47a5a7811e41236e3aed99534",
+      "sha256": "ab4c46a406e2dd43178beb418d3ab398f3309d36a0397b4a7f5e61f7fb89e330",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh022.off"
+    },
+    {
+      "filename": "mesh023.off",
+      "bytes": 790042,
+      "git_blob_sha1": "def52195d707ecc4e06912fd76d87ba26ed338fe",
+      "sha256": "8013c1a37c02a31e917d1e655e10dcb0fc4762040a8cd8d0f3624f183bdd3513",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh023.off"
+    },
+    {
+      "filename": "mesh024.off",
+      "bytes": 791017,
+      "git_blob_sha1": "33746b846e097008dea4a80c06566e144cf73d2b",
+      "sha256": "e7e1da31030c3fac75cf486bb217600a07aa225eb781f2ace2f75f573e01ce51",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh024.off"
+    },
+    {
+      "filename": "mesh025.off",
+      "bytes": 788725,
+      "git_blob_sha1": "129b096bf11145468c5486399ccc1f348ff2bdfd",
+      "sha256": "5e551aab592a2393b7e94181e081b633aa79db4087e5a92fbcc9576e1b128f48",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh025.off"
+    },
+    {
+      "filename": "mesh026.off",
+      "bytes": 787692,
+      "git_blob_sha1": "d6c859dcf577d560195e37497b5f6837809b6197",
+      "sha256": "a2d584f340d91be41abbbc1ba1fbab75cc018bb2cfc6f73effc51aa33279c721",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh026.off"
+    },
+    {
+      "filename": "mesh027.off",
+      "bytes": 786987,
+      "git_blob_sha1": "7434bf2c8adf448610c8d82c514a145eda2d3531",
+      "sha256": "3f12335440c46139837eff92d537740ee66bb18501a46c11f8f505325504f161",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh027.off"
+    },
+    {
+      "filename": "mesh028.off",
+      "bytes": 791432,
+      "git_blob_sha1": "09685d1ee5cc13fa84e27b63314f3f1c027b2113",
+      "sha256": "3fd4ed57626b5f2977a9c832542a6239039d79658482a8b795c11a57c5894f33",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh028.off"
+    },
+    {
+      "filename": "mesh029.off",
+      "bytes": 785504,
+      "git_blob_sha1": "0868ae0ee7ec85ec7cfce1fb38f318b7692594e6",
+      "sha256": "f8a60eb367afd891c98faf7146f4f7469e10ba572f1da77ef6440b3f5a3e01da",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh029.off"
+    },
+    {
+      "filename": "mesh030.off",
+      "bytes": 782889,
+      "git_blob_sha1": "07dfcdb91536fd51b7798c62f3b1ef7aff98b76a",
+      "sha256": "09f916873877c998e63932c045bc8c7b452583f05ff98ca431ba640aab884721",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh030.off"
+    },
+    {
+      "filename": "mesh031.off",
+      "bytes": 788830,
+      "git_blob_sha1": "960471b0a3ece97c7ca67094daaefdc71682c9e1",
+      "sha256": "6c7ef483984eeb0a1d8b748afd620d0a6177992ea2d31c44e9d7b0af54675396",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh031.off"
+    },
+    {
+      "filename": "mesh032.off",
+      "bytes": 789074,
+      "git_blob_sha1": "f5596ceac0671097051b87ad51adf1b8ed42bb4a",
+      "sha256": "9eff11f189a471e3c85ab83b3101ea522953ca2da2aedaa817b9b9c3a1d9eabf",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh032.off"
+    },
+    {
+      "filename": "mesh033.off",
+      "bytes": 790699,
+      "git_blob_sha1": "f4a6b2c47c022d479a7fe7a4be6b4f58588ef5d3",
+      "sha256": "e69ae982b03e78bea24c58c649012733bb3cfdee35cf1e95209d4c7972f64c79",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh033.off"
+    },
+    {
+      "filename": "mesh034.off",
+      "bytes": 787744,
+      "git_blob_sha1": "f97a96271ae36e76fb2229832c1f033697ae4b52",
+      "sha256": "58a6a210150263a1dedb9813613e5717b8eb99464c70072d17372131fcbdff91",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh034.off"
+    },
+    {
+      "filename": "mesh035.off",
+      "bytes": 785446,
+      "git_blob_sha1": "04385f492d81ac2070f46751a86469c110772b88",
+      "sha256": "050fabdac35e8f748ef21416bb6fa69d695d2de5cf9aef741bab4482086a9fae",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh035.off"
+    },
+    {
+      "filename": "mesh036.off",
+      "bytes": 778282,
+      "git_blob_sha1": "ae793017a1b91d072e4566e812b9092ebb3c0d56",
+      "sha256": "0203185339208c39c5fb39ef975a1b8659d055cd6e5cd52c427e7f8f842f35da",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh036.off"
+    },
+    {
+      "filename": "mesh037.off",
+      "bytes": 790237,
+      "git_blob_sha1": "64e1491d4c35227ccdd90446c065796dbcd130b0",
+      "sha256": "cdc22f0f77952df5515f3da66d960b41a0c4c9a7945a1d5890c3b85c2aaa8d09",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh037.off"
+    },
+    {
+      "filename": "mesh038.off",
+      "bytes": 789919,
+      "git_blob_sha1": "bce2513e04065973ae71e39cf19428dc10cb9c09",
+      "sha256": "c2ae1da28f5e420226897b8e9aa9b498201ebd704b0bbb93e88188918a2a8c60",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh038.off"
+    },
+    {
+      "filename": "mesh039.off",
+      "bytes": 783972,
+      "git_blob_sha1": "ad60e2f18670362aa36a9af13ee1dfd4798d65a6",
+      "sha256": "1cd42533ba134ccab8f8162be9a7eab8e1ef237ab4cdc3dbea169e2b03b8c7ef",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh039.off"
+    },
+    {
+      "filename": "mesh040.off",
+      "bytes": 789742,
+      "git_blob_sha1": "f9ba4ab7380509ea26d2d93acbbc38e6accf6a51",
+      "sha256": "f46ccf86c04f8c00274d2f74fc0c20930edc5f66648e440fa48da8958e076698",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh040.off"
+    },
+    {
+      "filename": "mesh041.off",
+      "bytes": 789495,
+      "git_blob_sha1": "cf8c477a5e6b0a8b0e63f5e2a5ebc44b67a9f0cf",
+      "sha256": "9f2e05c0238a2037587dd343f6099c248aac721ec59d9f0778fb09fcb7b18043",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh041.off"
+    },
+    {
+      "filename": "mesh042.off",
+      "bytes": 779623,
+      "git_blob_sha1": "e31157c4832e01948605b3de1c6e69e81e5e4eb7",
+      "sha256": "697e11c94502ea6796eb8f99fec30feda4aa299ef29ecd9583f781bfb2544fd0",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh042.off"
+    },
+    {
+      "filename": "mesh043.off",
+      "bytes": 790651,
+      "git_blob_sha1": "802b766e9245d7c64491808b1fe695b052173322",
+      "sha256": "8fe8bacdf6238b9603175c547f3877db01c2ef4bab7d76e2bdd90efb3313db2e",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh043.off"
+    },
+    {
+      "filename": "mesh044.off",
+      "bytes": 788621,
+      "git_blob_sha1": "45478ff562d0ceada2d32251c3e17c1af81c1bb5",
+      "sha256": "928fd1d252699a44e0954fd5a7e764b051a17ce6e690dd91fd176f56149e6310",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh044.off"
+    },
+    {
+      "filename": "mesh045.off",
+      "bytes": 788051,
+      "git_blob_sha1": "9baafc35cef26da5b826eff9b019bf87aca94577",
+      "sha256": "e559f630674d75c64cd316d2aaec0a2f89131c7e92d020fa0d30c2e3d96e3fe6",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh045.off"
+    },
+    {
+      "filename": "mesh046.off",
+      "bytes": 782205,
+      "git_blob_sha1": "601b13509fefc65530508cbfc76f8cc03662e697",
+      "sha256": "3e9ec9f304bb2b04500a6023cb6f782053ae9ab95e98d90672a968c963a3189d",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh046.off"
+    },
+    {
+      "filename": "mesh047.off",
+      "bytes": 788895,
+      "git_blob_sha1": "bda7bd068adf1b4f1abada09bd3657bdf46e8ece",
+      "sha256": "d99c8344e8fc18bebcef808f72cf5c07ce392768f9c20c2280219b67dd807fb3",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh047.off"
+    },
+    {
+      "filename": "mesh048.off",
+      "bytes": 789799,
+      "git_blob_sha1": "ecc11f6493fbb756664e0ac9c65c38728ca51218",
+      "sha256": "035e41e72c2dbb5d57d141e30090427052653fbdd15022a2be506c3f76139c95",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh048.off"
+    },
+    {
+      "filename": "mesh049.off",
+      "bytes": 792524,
+      "git_blob_sha1": "9bbe4a610eafc9b119e999a0004c3f5574595fc4",
+      "sha256": "f96f80318f3621c893cd1442f430c19f3e66df92401ea3445f933f720720ca4d",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh049.off"
+    },
+    {
+      "filename": "mesh050.off",
+      "bytes": 790465,
+      "git_blob_sha1": "ea661a77a20eb4835d66be5adb6fc378d6986b5e",
+      "sha256": "8ef027edfa794333b7d9a268207ebfcbd162f82f6d0674f971096c2ecf0a8e78",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh050.off"
+    },
+    {
+      "filename": "mesh052.off",
+      "bytes": 789290,
+      "git_blob_sha1": "5bdcf388e9ee4dd6831219eb57704f13f46c0c24",
+      "sha256": "2b4b04ebb831683d1635e2f9ed97d31017330cf7b6d014c8984c7b2dbc5e2156",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh052.off"
+    },
+    {
+      "filename": "mesh053.off",
+      "bytes": 790916,
+      "git_blob_sha1": "b4773d9a5970f2c6f03234e8e1a0393609c64f87",
+      "sha256": "4b8d7bace7d4b5ef371b3f1b99cc88fe5e290a6038ca81818b0c200a740ebe8b",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh053.off"
+    },
+    {
+      "filename": "mesh054.off",
+      "bytes": 792924,
+      "git_blob_sha1": "cc3a6ffa89457c7f7b7adec06caa370ad82950be",
+      "sha256": "79fba18c830bf577abad498e6516dfde7c8bfb290f68c4b624b5691d7b54eed6",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh054.off"
+    },
+    {
+      "filename": "mesh055.off",
+      "bytes": 789277,
+      "git_blob_sha1": "c468ddb4ca7a2cca02d265550360307b6a43a304",
+      "sha256": "a3b0105f1fc49d68a8b79d6433f4e10d7d418699c3218dba3a310620d022db5a",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh055.off"
+    },
+    {
+      "filename": "mesh056.off",
+      "bytes": 792287,
+      "git_blob_sha1": "1f9c0a67098c1a53907be3eb0be5c39d87ee917d",
+      "sha256": "27b4e53a77ab6e67364e45b9e6da79312c3d67f2862cb4de084af875f82b5958",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh056.off"
+    },
+    {
+      "filename": "mesh057.off",
+      "bytes": 787339,
+      "git_blob_sha1": "8e70543150952e5b63ef5eb267a0a6eb7e3635fd",
+      "sha256": "fc432393facf6c578f56b1e7c2ee228980170914842e1e02695adec0b9e4239f",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh057.off"
+    },
+    {
+      "filename": "mesh058.off",
+      "bytes": 788403,
+      "git_blob_sha1": "0c81afcaad2cdd4e56f652998e2ac5a752de3738",
+      "sha256": "f8c7964cfe4502456458bf7301ac2935717edfc9298369cf702b6a35c9ac87b1",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh058.off"
+    },
+    {
+      "filename": "mesh059.off",
+      "bytes": 784350,
+      "git_blob_sha1": "aff53dd21070c23003e45fe02667563459d7d563",
+      "sha256": "09637e072bc0b870df12a2ba6cee481bcf24edf787d58e5e8fe95b31d5ec6def",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh059.off"
+    },
+    {
+      "filename": "mesh060.off",
+      "bytes": 788977,
+      "git_blob_sha1": "be8486726dca7386bac79c7d66bf053395b92f05",
+      "sha256": "5f04827be6912557728a88485943d7b3f3bd9765c381e95b7e447544368bccd6",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh060.off"
+    },
+    {
+      "filename": "mesh061.off",
+      "bytes": 791084,
+      "git_blob_sha1": "84de606dbee88d6653dbdfda72da3ebaf3432a2a",
+      "sha256": "822b34bfdc21d69e51f75e9f284e135b9e8c6b4f61f180a74191cb3543ceed9c",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh061.off"
+    },
+    {
+      "filename": "mesh062.off",
+      "bytes": 783614,
+      "git_blob_sha1": "94b43dc681436bcf93e6905b26a579b18e038aff",
+      "sha256": "9385028c4fa5e8625ba4dc486236c67cdcc398f3e5b46606d6e112df0424bee6",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh062.off"
+    },
+    {
+      "filename": "mesh063.off",
+      "bytes": 790104,
+      "git_blob_sha1": "990154aa4a08f690a2befa371d9e855091fb4f44",
+      "sha256": "92b91eb7154436a38cf5a7f0d8daefc970d0c7edad9a0d3602c72aa87accb084",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh063.off"
+    },
+    {
+      "filename": "mesh064.off",
+      "bytes": 788441,
+      "git_blob_sha1": "88bf7d3d55cc1e9912f0c43f34490e03d1218598",
+      "sha256": "4ddb3e4aeebfb2a805fda96b325834603be91ca3ac4c0108bc73f67c9a2a3e6b",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh064.off"
+    },
+    {
+      "filename": "mesh065.off",
+      "bytes": 789667,
+      "git_blob_sha1": "9d4ac74ba8344b160a08c31d9c8d22fb812b6ecc",
+      "sha256": "abba8b9f1ac19c05517914daf8406752da580a58ce6f0870b3513eaa42add655",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh065.off"
+    },
+    {
+      "filename": "mesh066.off",
+      "bytes": 788072,
+      "git_blob_sha1": "41f84a9a47f0d29c11a1134afbff503d73563a7b",
+      "sha256": "3b20de5f4fc2acf30693a368358d7a8975d0fdefed14dbfde21107f3e25cab6c",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh066.off"
+    },
+    {
+      "filename": "mesh067.off",
+      "bytes": 788513,
+      "git_blob_sha1": "e8c3fa240b88d21f96af038267d32838e6d2d54e",
+      "sha256": "63a394f5e94940fa39c59a7b24bfdd82108a1c13bb66c5919165d39bb3825f89",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh067.off"
+    },
+    {
+      "filename": "mesh068.off",
+      "bytes": 790907,
+      "git_blob_sha1": "493a70ebeb9fd9d70feafff157f3fcb713e89ebe",
+      "sha256": "f4e61cf2bf116b2f3a0db3b75af6fd708dc9fd36ea50c85114dc80500234ff0f",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh068.off"
+    },
+    {
+      "filename": "mesh069.off",
+      "bytes": 792692,
+      "git_blob_sha1": "38d0a2b543b1913f73310767bd441950dd59d36b",
+      "sha256": "d8486e34da25b82988931d773375a3527016a19dff041348bced4541337b278d",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh069.off"
+    },
+    {
+      "filename": "mesh070.off",
+      "bytes": 784765,
+      "git_blob_sha1": "fc785ad31cecb290016dec6a6eb21c5919d36315",
+      "sha256": "bb86d03e5b72e4bb8e3aa7b046b6096ba955a3f06f93b8dec371d0e19cb0b61d",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh070.off"
+    },
+    {
+      "filename": "mesh071.off",
+      "bytes": 785851,
+      "git_blob_sha1": "d0362782ee6c595b0ce8b67c77c7a05893b4a670",
+      "sha256": "7caecefc46e1ce40881286030a44459c04fe00eedc701d52df4cef631ec8fe19",
+      "url": "https://raw.githubusercontent.com/fbernardpi/becos-code/56985518904251bb0da84288516c24b5078d9854/data/SCAPE/Meshes/mesh071.off"
+    }
+  ]
+}
