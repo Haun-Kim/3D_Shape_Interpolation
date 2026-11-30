@@ -1,9 +1,10 @@
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import TYPE_CHECKING
 
 import numpy as np
 
+from .alignment import RigidAlignment, align_target
 from .io import load_mesh
 from .validation import validate_mesh_pair
 from .visualization.renderer import parse_view
@@ -21,6 +22,12 @@ class MeshPair:
     ground_truth: np.ndarray | None = None
     source_path: Path | None = None
     target_path: Path | None = None
+    alignment: RigidAlignment | None = None
+
+    def aligned(self) -> "MeshPair":
+        """Copy of the pair with the target rigidly moved onto the source."""
+        target, alignment = align_target(self.source, self.target)
+        return replace(self, target=target, alignment=alignment)
 
     @classmethod
     def from_files(cls, source: str | Path, target: str | Path) -> "MeshPair":

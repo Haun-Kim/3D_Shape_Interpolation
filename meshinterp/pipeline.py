@@ -48,6 +48,10 @@ def run_pipeline(
         progress(
             f"{len(pair.source):,} vertices / {len(pair.faces):,} triangles; {len(result.frames)} frames"
         )
+        if pair.alignment is not None:
+            progress(
+                f"Alignment: target rotated {pair.alignment.angle_degrees:.1f} deg and moved onto the source"
+            )
         if local:
             interp = result.interpolator
             progress(

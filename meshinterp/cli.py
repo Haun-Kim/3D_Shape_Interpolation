@@ -30,6 +30,11 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--no-gif", action="store_true")
     parser.add_argument("--no-obj", action="store_true")
     parser.add_argument("--figure", action="store_true", help="Save a PNG frame strip")
+    parser.add_argument(
+        "--align",
+        action="store_true",
+        help="Rigidly rotate and move the target onto the source before interpolating",
+    )
     region = parser.add_mutually_exclusive_group()
     region.add_argument(
         "--region-mask",
@@ -73,11 +78,18 @@ def run(args) -> dict:
         selection = RegionSelection.from_axis(
             pair, args.region_axis, *(args.region_range or (0.5, 0.75))
         )
+    handle_targets = selection.handle_targets if selection is not None else None
+    if args.align:
+        # A saved selection matches the files as loaded, so align after reading it and
+        # move its handle targets with the target mesh.
+        pair = pair.aligned()
+        if handle_targets is not None and len(handle_targets):
+            handle_targets = pair.alignment.apply(handle_targets)
     config = InterpolationConfig(
         frames=args.frames,
         region_weights=selection.weights if selection is not None else weights,
         handle_vertices=selection.handle_vertices if selection is not None else None,
-        handle_targets=selection.handle_targets if selection is not None else None,
+        handle_targets=handle_targets,
     )
     _, report = run_pipeline(pair, config, output, load_seconds=time.perf_counter() - started)
     return report
