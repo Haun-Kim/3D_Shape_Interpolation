@@ -6,5 +6,10 @@ dependencies:
   - numpy>=2.0
   - scipy>=1.14
   - trimesh>=5.1,<6
+  - pillow>=10           # GIF output
+  - matplotlib>=3.8      # frame strip figures
   - scikit-sparse        # CHOLMOD solver (optional; SciPy is used when missing)
   - pytest>=8
+  - pip
+  - pip:
+      - polyscope>=2.6   # optional region editor for local interpolation (needs a display)

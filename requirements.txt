@@ -1,3 +1,5 @@
 numpy>=2.0
 scipy>=1.14
+Pillow>=10
+matplotlib>=3.8
 trimesh>=5.1,<6

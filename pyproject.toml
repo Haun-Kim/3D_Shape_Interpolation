@@ -5,12 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "starlab-mesh-interpolation"
 dynamic = ["version"]
-description = "Shape interpolation between 3D meshes with given vertex correspondence"
+description = "Global and local shape interpolation between 3D meshes with given vertex correspondence"
 requires-python = ">=3.12"
-dependencies = ["numpy>=2.0", "scipy>=1.14", "trimesh>=5.1,<6"]
+dependencies = ["numpy>=2.0", "scipy>=1.14", "Pillow>=10", "matplotlib>=3.8", "trimesh>=5.1,<6"]
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
+ui = ["polyscope>=2.6,<3"]  # region editor for local interpolation
 dev = ["pytest>=8", "ruff>=0.17"]
 
 [project.scripts]

@@ -44,7 +44,7 @@ from meshinterp.validation import validate_mesh_pair  # noqa: E402
 
 KST = timezone(timedelta(hours=9), "KST")
 ENDPOINT_TOLERANCE = 1e-6  # 첫/끝 프레임 오차 허용치, 원본 bounding box 대각선 길이 대비
-PACKAGES = ["numpy", "scipy", "trimesh", "scikit-sparse"]
+PACKAGES = ["numpy", "scipy", "trimesh", "pillow", "scikit-sparse"]
 
 
 class SetupError(RuntimeError):

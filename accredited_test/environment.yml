@@ -9,3 +9,4 @@ dependencies:
   - scipy=1.18
   - scikit-sparse=0.5   # CHOLMOD 희소 인수분해. 없으면 SciPy splu로 자동 대체
   - trimesh=5.2         # OFF/OBJ 읽기
+  - pillow>=10          # meshinterp 패키지 import에 필요 (GIF 저장 모듈)
