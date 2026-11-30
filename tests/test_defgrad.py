@@ -1,7 +1,7 @@
 import numpy as np
 from scipy.spatial.transform import Rotation
+from shapes import make_icosphere, twist
 
-from meshinterp.datasets import make_icosphere, twist
 from meshinterp.interpolation.gradients import (
     deformation_gradients,
     face_frames,

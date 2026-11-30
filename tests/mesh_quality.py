@@ -1,22 +1,12 @@
+"""Mesh quality measures used by the interpolation tests."""
+
 import numpy as np
 
-from .interpolation.operators import gradient_operator, jacobians
+from meshinterp.interpolation.operators import jacobians
 
 
 def singular_values(V_src, F, X):
     return np.linalg.svd(jacobians(V_src, F, X), compute_uv=False)
-
-
-def arap_energy(V_src, F, X, area=None):
-    sv = singular_values(V_src, F, X)[:, :2]
-    if area is None:
-        _, _, area = gradient_operator(V_src, F)
-    return float(np.sum(area[:, None] * (sv - 1.0) ** 2))
-
-
-def conformal_distortion(V_src, F, X):
-    sv = singular_values(V_src, F, X)[:, :2]
-    return sv[:, 0] / np.maximum(sv[:, 1], 1e-12)
 
 
 def edge_length_error(V_ref, X, F):

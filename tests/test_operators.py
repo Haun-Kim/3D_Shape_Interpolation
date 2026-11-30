@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
+from shapes import make_cylinder, make_icosphere, twist
 
-from meshinterp.datasets import make_cylinder, make_icosphere, twist
 from meshinterp.interpolation.operators import gradient_operator, hat_gradients
 
 

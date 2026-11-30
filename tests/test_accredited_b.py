@@ -1,11 +1,13 @@
 import hashlib
 import importlib.util
+import io
 import json
+import tarfile
 from pathlib import Path
 
 import pytest
+from shapes import make_icosphere, twist
 
-from meshinterp.datasets import make_icosphere, twist
 from meshinterp.io import write_obj
 
 SCRIPT = Path(__file__).resolve().parents[1] / "accredited_test" / "test_b.py"
@@ -70,19 +72,84 @@ def test_failed_result_check(script_b, tmp_path, monkeypatch):
     assert _run(script_b, tmp_path, _cases(tmp_path)) == 1
 
 
-def test_prepare_data_offline_reports_missing_files(tmp_path):
+@pytest.fixture
+def prepare_data(tmp_path, monkeypatch):
     spec = importlib.util.spec_from_file_location(
         "prepare_data", SCRIPT.with_name("prepare_data.py")
     )
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
-    data = dict(
+    monkeypatch.setattr(module, "ROOT", tmp_path / "root")
+    return module
+
+
+def _data_spec(tmp_path, *, downloads=(), archives=()):
+    spec = dict(
         repository="local",
         commit="0" * 40,
-        downloads=[dict(path="data/__missing__/a.off", url="file:///missing", sha256="0" * 64)],
-        scape_common_faces=dict(faces_from="data/__missing__/a.off", files=[]),
+        downloads=list(downloads),
+        scape_common_faces=dict(faces_from="data/missing.off", files=[]),
+        mit_mesh_animation=dict(page="local", archives=list(archives)),
     )
     path = tmp_path / "data.json"
-    path.write_text(json.dumps(data))
-    assert module.main(["--data", str(path), "--offline"]) == 2
-    assert not (SCRIPT.parents[1] / "data" / "__missing__").exists()
+    path.write_text(json.dumps(spec))
+    return path
+
+
+def _sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def _archive(tmp_path, members):
+    path = tmp_path / "meshes.tgz"
+    with tarfile.open(path, "w:gz") as tar:
+        for name, data in members.items():
+            info = tarfile.TarInfo(name)
+            info.size = len(data)
+            tar.addfile(info, io.BytesIO(data))
+    data = path.read_bytes()
+    return dict(
+        motion="test",
+        path="data/MIT/raw/test_meshes.tgz",
+        url=path.as_uri(),
+        size=len(data),
+        sha256=_sha(data),
+        files=[
+            dict(member=name, path=f"data/MIT/obj/test_{i:04d}.obj", sha256=_sha(content))
+            for i, (name, content) in enumerate(members.items())
+            if name.endswith(".obj")
+        ],
+    )
+
+
+def test_prepare_data_offline_reports_missing_files(prepare_data, tmp_path):
+    missing = dict(path="data/a.off", url="file:///missing", sha256="0" * 64)
+    assert (
+        prepare_data.main(["--data", str(_data_spec(tmp_path, downloads=[missing])), "--offline"])
+        == 2
+    )
+    assert not (tmp_path / "root").exists()
+
+
+def test_prepare_data_extracts_only_listed_members(prepare_data, tmp_path):
+    members = {"meshes/mesh_0000.obj": b"v 0 0 0\n", "meshes/mesh_0010.obj": b"v 1 0 0\n"}
+    archive = _archive(tmp_path, {**members, "meshes/readme.txt": b"skip"})
+    data = _data_spec(tmp_path, archives=[archive])
+    assert prepare_data.main(["--data", str(data)]) == 0
+    root = tmp_path / "root"
+    assert (root / "data/MIT/obj/test_0000.obj").read_bytes() == members["meshes/mesh_0000.obj"]
+    assert (root / "data/MIT/obj/test_0001.obj").read_bytes() == members["meshes/mesh_0010.obj"]
+    assert sorted(p.name for p in (root / "data/MIT/obj").iterdir()) == [
+        "test_0000.obj",
+        "test_0001.obj",
+    ]
+    # 준비가 끝나면 압축 파일 없이도 확인만으로 통과한다.
+    (root / archive["path"]).unlink()
+    assert prepare_data.main(["--data", str(data), "--offline"]) == 0
+
+
+def test_prepare_data_rejects_changed_archive(prepare_data, tmp_path):
+    archive = _archive(tmp_path, {"meshes/mesh_0000.obj": b"v 0 0 0\n"})
+    archive["sha256"] = "0" * 64
+    assert prepare_data.main(["--data", str(_data_spec(tmp_path, archives=[archive]))]) == 2
+    assert not (tmp_path / "root/data/MIT/obj").exists()

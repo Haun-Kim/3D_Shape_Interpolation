@@ -44,7 +44,7 @@ from meshinterp.validation import validate_mesh_pair  # noqa: E402
 
 KST = timezone(timedelta(hours=9), "KST")
 ENDPOINT_TOLERANCE = 1e-6  # 첫/끝 프레임 오차 허용치, 원본 bounding box 대각선 길이 대비
-PACKAGES = ["numpy", "scipy", "trimesh", "pillow", "scikit-sparse"]
+PACKAGES = ["numpy", "scipy", "trimesh", "scikit-sparse"]
 
 
 class SetupError(RuntimeError):
@@ -280,7 +280,7 @@ def main(argv=None):
     total = len(loaded) * args.repeat
     width = len(str(total))
     header = (
-        f"{'#':>{2 * width + 1}}  {_fit('시험 쌍', 28)}{_fit('정점', 8, True)}"
+        f"{'#':>{2 * width + 1}}  {_fit('시험 쌍', 32)}{_fit('정점', 8, True)}"
         f"{_fit('삼각형', 8, True)}{_fit('T (초)', 9, True)}  결과"
     )
     log(header)
@@ -311,7 +311,7 @@ def main(argv=None):
             label = f"{Path(case['source']).stem} -> {Path(case['target']).stem}"
             verdict = "PASS" if passed else ("FAIL(검사)" if not check["passed"] else "FAIL(시간)")
             log(
-                f"{len(measurements):>{width}}/{total:<{width}}  {label:<28}{len(V0):>8,}{len(F):>8,}"
+                f"{len(measurements):>{width}}/{total:<{width}}  {label:<32}{len(V0):>8,}{len(F):>8,}"
                 f"{elapsed:>9.3f}  {verdict}"
             )
             if args.save_frames and repeat == 0:

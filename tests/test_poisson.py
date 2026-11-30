@@ -2,17 +2,17 @@ import time
 
 import numpy as np
 import scipy.sparse as sp
-from scipy.spatial.transform import Rotation
-
-from meshinterp.datasets import bend, make_cylinder, make_icosphere, twist
-from meshinterp.interpolation import ShapeInterpolator
-from meshinterp.interpolation.operators import gradient_operator, jacobians
-from meshinterp.metrics import (
+from mesh_quality import (
     area_ratio,
     edge_length_error,
     flipped_faces,
     singular_values,
 )
+from scipy.spatial.transform import Rotation
+from shapes import bend, make_cylinder, make_icosphere, twist
+
+from meshinterp.interpolation import ShapeInterpolator
+from meshinterp.interpolation.operators import gradient_operator, jacobians
 
 TOL = 1e-8
 

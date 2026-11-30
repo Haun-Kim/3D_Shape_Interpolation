@@ -1,6 +1,5 @@
 # 시험 스크립트 B 전용 최소 conda 환경. Dockerfile이 이미지 안에 만든다.
 # linux-aarch64(Apple Silicon의 Docker)와 linux-64에 모두 conda-forge 패키지가 있다.
-# libigl은 형태 보간 계산에 필요 없으므로 넣지 않는다.
 name: meshinterp-test
 channels:
   - conda-forge
@@ -10,4 +9,3 @@ dependencies:
   - scipy=1.18
   - scikit-sparse=0.5   # CHOLMOD 희소 인수분해. 없으면 SciPy splu로 자동 대체
   - trimesh=5.2         # OFF/OBJ 읽기
-  - pillow>=10          # meshinterp 패키지 import에 필요 (GIF 저장 모듈)

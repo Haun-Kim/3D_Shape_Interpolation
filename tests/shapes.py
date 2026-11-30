@@ -1,3 +1,5 @@
+"""Synthetic meshes and deformations used by the tests."""
+
 import numpy as np
 
 
@@ -67,19 +69,6 @@ def _subdivide(V, F):
         ab, bc, ca = midpoint(a, b), midpoint(b, c), midpoint(c, a)
         new_F += [[a, ab, ca], [b, bc, ab], [c, ca, bc], [ab, bc, ca]]
     return np.asarray(new_V, dtype=np.float64), np.asarray(new_F, dtype=np.int32)
-
-
-def make_blob(subdiv=4, seed=0, amp=0.35, n_bumps=7):
-    V, F = make_icosphere(subdiv)
-    rng = np.random.default_rng(seed)
-    centers = rng.normal(size=(n_bumps, 3))
-    centers /= np.linalg.norm(centers, axis=1, keepdims=True)
-    widths = rng.uniform(0.25, 0.6, n_bumps)
-    amps = rng.uniform(0.5, 1.0, n_bumps) * amp
-    r = np.ones(len(V))
-    for c, w, a in zip(centers, widths, amps, strict=True):
-        r += a * np.exp(-(((1.0 - V @ c) / w) ** 2))
-    return V * r[:, None], F
 
 
 def make_cylinder(n_theta=32, n_z=24, radius=0.25, height=2.0):

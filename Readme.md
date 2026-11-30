@@ -1,60 +1,72 @@
 # 3차원 모델 형태 보간
 
-대응관계가 주어진 mesh 쌍을 전역 또는 지역 보간하는 Python 모듈입니다. 현재 버전은 **1.0.1**입니다.
+정점 대응 관계가 주어진 두 3차원 모델 사이의 중간 형태를 계산하는 Python 모듈입니다.
+두 모델은 정점 순서와 삼각형 연결 구조가 같아야 합니다.
+
+삼각형마다 원본에서 목표로 가는 변형을 회전과 늘어남으로 나누어 보간하고, Poisson 방정식을 풀어
+중간 모델의 정점 좌표를 복원합니다(Xu et al., "Poisson Shape Interpolation", 2005).
+선형계 풀이에는 CHOLMOD(scikit-sparse)를 쓰고, 설치되어 있지 않으면 SciPy를 씁니다.
+
+## 설치
 
 ```bash
+conda env create -f environment.yml
 conda activate shapeinterp
-python -m meshinterp \
-  --source data/TOSCA/off/horse0.off \
-  --target data/TOSCA/off/horse5.off \
-  --out out/horse --frames 21
 ```
 
-결과 GIF는 `out/horse/animation.gif`에 생성됩니다. `out/`은 실행할 때 다시 만들어집니다.
-
-지역 보간은 먼저 편집 창에서 영역과 handle을 선택하고 저장합니다.
+## 실행
 
 ```bash
-python -m meshinterp.editing.cli \
-  --source data/TOSCA/off/horse0.off \
-  --target data/TOSCA/off/horse5.off \
-  --selection selections/horse_region.json
+python -m meshinterp --source examples/source.obj --target examples/target.obj \
+  --out out/example --frames 21
 ```
 
-`Paint ROI`로 영역을 칠하고 필요하면 handle을 지정한 뒤 `Save and close`를 누릅니다.
-저장된 파일로 전역 보간과 같은 방식으로 결과를 생성합니다.
+t = 0부터 1까지 같은 간격의 21개 프레임을 `out/example/frame_000.obj` ~ `frame_020.obj`로 저장하고,
+보간 계산 시간을 출력합니다. 입력 형식은 OFF, OBJ, PLY입니다.
+
+Python에서는 다음과 같이 씁니다.
+
+```python
+from meshinterp import ShapeInterpolator
+from meshinterp.io import load_mesh
+
+V0, F = load_mesh("examples/source.obj")
+V1, _ = load_mesh("examples/target.obj")
+interpolator = ShapeInterpolator(V0, V1, F)
+middle = interpolator(0.5)            # t = 0.5의 정점 좌표
+frames = interpolator.sequence(21)    # t = 0, 0.05, ..., 1
+```
+
+## 시험 스크립트 B
+
+공인 시험 항목 "3차원 모델 형태 보간 속도"를 실행하는 스크립트와 실행 환경은
+[accredited_test/](accredited_test/README.md)에 있습니다.
 
 ```bash
-python -m meshinterp \
-  --source data/TOSCA/off/horse0.off \
-  --target data/TOSCA/off/horse5.off \
-  --region-file selections/horse_region.json \
-  --out out/horse_local --frames 21 --figure
+bash accredited_test/run_test_b.sh
 ```
 
-`out/horse_local/`에 GIF, OBJ 시퀀스와 프레임 그림을 저장합니다.
-계산·저장·렌더링 시간은 터미널과 `report.json`의 `timings_seconds`에서 확인합니다.
-
-- [전체 문서](docs/README.md)
-- [설치·실행·Python API·데이터셋 데모](docs/usage.md)
-- [모듈 구조](docs/architecture.md)
-- [지역 보간 시범 기능·실행 예제](docs/local_interpolation.md)
-- [SW자산등록·컴퓨터프로그램 등록 자료](docs/registration/README.md)
+## 구성
 
 ```text
-meshinterp/           실행 모듈
-examples/             자체 합성 입력과 수동 마커
-data/                 다운로드한 외부 데이터셋
-tests/                자동 테스트
-tools/registration/   등록 자료 생성 스크립트
-docs/                 사용 설명·원본 참고 문서·등록 자료
+meshinterp/
+  interpolation/   형태 보간 계산 (변형 분해와 보간, 그래디언트 연산자, Poisson 복원)
+  io/              모델 파일 읽기와 OBJ 저장
+  validation.py    입력 모델과 대응 관계 확인
+  cli.py           명령행 실행
+accredited_test/   시험 스크립트 B, 시험 조건, 데이터 준비, Docker 실행 환경
+examples/          작은 예제 모델 쌍
+tests/             자동 테스트
 ```
 
-검증은 프로젝트 폴더에서 실행합니다.
+## 자동 테스트
 
 ```bash
-python -m pytest -q --disable-warnings
+python -m pytest -q
 ```
 
-실행 코드는 `meshinterp/`에 모았습니다. 최상위 Python 호환 파일은 제거했습니다.
-데이터셋 데모는 `python -m meshinterp.experiments.cli`로 실행합니다.
+`tests/`의 자동 테스트는 시험 실행에는 필요하지 않습니다. 코드를 고친 뒤 다음을 확인하는 데 씁니다.
+
+- 그래디언트 연산자와 Poisson 복원이 수학적으로 맞는지
+- 보간 결과의 양 끝이 입력 모델과 같은지
+- 시험 스크립트 B가 기준 초과, 해시 불일치, 잘못된 결과를 제대로 판정하는지

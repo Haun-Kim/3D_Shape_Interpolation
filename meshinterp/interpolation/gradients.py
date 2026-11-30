@@ -51,7 +51,8 @@ def polar_decompose(S):
 def prepare_interpolation(V_src, V_tgt, F):
     S = deformation_gradients(V_src, V_tgt, F)
     R, Sc = polar_decompose(S)
-    rotvec = Rotation.from_matrix(R).as_rotvec()  # (nf, 3), rotvec = angle * axis (axis is unit vector)
+    # (nf, 3), rotvec = angle * axis (axis is unit vector)
+    rotvec = Rotation.from_matrix(R).as_rotvec()
     return rotvec, Sc
 
 

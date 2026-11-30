@@ -1,5 +1,5 @@
 {
-  "description": "시험 스크립트 B 시험 조건. 대응 관계(같은 정점 순서와 연결 구조)가 주어진 정점 1만~2만 개 모델 쌍의 형태 보간 계산 시간. 정점 수 범위에 드는 TOSCA 말·켄타우로스와 SCAPE 사람 모델 85개를 모두 사용하며, 분류마다 첫 번째 모델을 원본, 나머지 모델을 목표로 한다.",
+  "description": "시험 스크립트 B 시험 조건. 대응 관계(같은 정점 순서와 연결 구조)가 주어진 정점 1만~2만 개 모델 쌍의 형태 보간 계산 시간. 정점 수 범위에 드는 TOSCA 말·켄타우로스와 SCAPE 사람 모델 85개를 모두 사용하고, MIT 사람 동작 캡처 데이터의 동작 4개에서 10프레임 간격으로 고른 모델 69개를 더한다(총 154개). 분류마다 첫 번째 모델을 원본, 나머지 모델을 목표로 한다.",
   "criterion_seconds": 2.0,
   "frames": 21,
   "vertex_range": [
@@ -662,6 +662,526 @@
       "target": "data/SCAPE/off/mesh071.off",
       "source_sha256": "90c60954024c473cc238ddb54d5bd6737e09c9bed9b0217f4f7d3164d4d03ed7",
       "target_sha256": "e6063d705041412f3a5d79565a9c2e5f9ee37cd9b1460ceb30a3a875151513a2"
+    },
+    {
+      "id": "crane-01",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0010.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "841165e31d89d51ecef56ce1bba3b52e1aa030b03d5920ce01ec2889cb313323"
+    },
+    {
+      "id": "crane-02",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0020.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "82e6ecf0c28743adb240aa669c54f921221e500fabeb718171ec3ecd01b8d4da"
+    },
+    {
+      "id": "crane-03",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0030.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "8fad28fdaf4c9dc3de971ff49e1396864851394f897f10043d9556837c78095e"
+    },
+    {
+      "id": "crane-04",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0040.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "181ab60b70383de6cba815755d52310f428676592eb896e7ee7241bd1828fcdf"
+    },
+    {
+      "id": "crane-05",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0050.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "2cc1f0ee0b8c5f381473c5272dcde276e047d27158b1945e3128b4aaf47b37e9"
+    },
+    {
+      "id": "crane-06",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0060.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "1a229903e3ba0270d16ef5772642971339aedf418b822f32091b003ac2925eb2"
+    },
+    {
+      "id": "crane-07",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0070.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "4819d4c1eccf0f3b01a132e330d1b51859251c4fd5e8b883234b9a26a1ee4cbd"
+    },
+    {
+      "id": "crane-08",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0080.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "98590955f20477c978124b864bf8093065bb8705fea612218957b30ceca0f967"
+    },
+    {
+      "id": "crane-09",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0090.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "9f47436aabcfd63a3e052c81d231e34f63eb1c7f0c86be8e452d44a9d5433658"
+    },
+    {
+      "id": "crane-10",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0100.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "85db8a5d09c3fac85f7baa00409d68b28c6b2476299a75f14b23afaa28bc9f3c"
+    },
+    {
+      "id": "crane-11",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0110.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "930b8e9e1cc58c0dee30035133af2dab5693e52bdda92440d2b035a08ab85e89"
+    },
+    {
+      "id": "crane-12",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0120.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "d1e97b2cb0aa20e28ce0697ab053d63d43bdcdf47c4457682be1e687bd1976b2"
+    },
+    {
+      "id": "crane-13",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0130.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "7425672e119f07388d967d4a6e3bda06b7b405f31c7db3623d229765d7c9cfa3"
+    },
+    {
+      "id": "crane-14",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0140.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "c96b7408e140db1c04e120e0706ba8d73987a89bac9fc5d5eb21c0bfe1aea4e4"
+    },
+    {
+      "id": "crane-15",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0150.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "eae1fa6b491df4f1e64ae445c0dc87b5a454502e0cf82cc07d16e5110cba9216"
+    },
+    {
+      "id": "crane-16",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0160.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "f6dd2297a8d51dbcf9638d8ac1757d3f313454f39c7afea5462b96493461b0ac"
+    },
+    {
+      "id": "crane-17",
+      "group": "MIT 사람 동작(crane)",
+      "source": "data/MIT/obj/crane_0000.obj",
+      "target": "data/MIT/obj/crane_0170.obj",
+      "source_sha256": "fb155b5cc38f7ef378b53603aff18eaf5836c8217ba42ebfd1372988b0dbb365",
+      "target_sha256": "20c5bbc1c217c7b2411639e170c9faa9e21c39b750880c4b337d47802e36403f"
+    },
+    {
+      "id": "jumping-01",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0010.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "968a3f4c1a71807acd5863cfdb874522d090dad58d9fdb601ea9ec61111ecbaa"
+    },
+    {
+      "id": "jumping-02",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0020.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "4ab1741dfe1739124c4c4ef72946e8943f52d42129fbc47d38d87cce4bd0ee0d"
+    },
+    {
+      "id": "jumping-03",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0030.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "e2ebcc336ce80072ee66bddab21436ae4ddc26287bf04514226ba51007e7ba94"
+    },
+    {
+      "id": "jumping-04",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0040.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "6809adf4e72daca65eb897db5b3cb58090c7943afb6111d2d331c545aae3e7fb"
+    },
+    {
+      "id": "jumping-05",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0050.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "6ebd21c6e58033425880570f76b986eb15ca5855d306ef3b8faed4fd74f54086"
+    },
+    {
+      "id": "jumping-06",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0060.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "460f4a52102049a1405738bf8a005b5f62b82cbaee07b1d68ee789fc6dbd1e50"
+    },
+    {
+      "id": "jumping-07",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0070.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "1da997604ff139aa2ad4ff0d686facc9510bd393ced123e7360c47d0514a74e3"
+    },
+    {
+      "id": "jumping-08",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0080.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "c03fd89f478667090b655d8c70ec1cbc412fd8c5e41e63508a7f1761985fdc8c"
+    },
+    {
+      "id": "jumping-09",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0090.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "a985f86f1b13b1f39919ca30e4d030e83707b209733a009a6fc3ba7a6b5dd0e7"
+    },
+    {
+      "id": "jumping-10",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0100.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "4f1692fc7f52a4aac230e7ef2dba9b5398d9d37bf9933433997fae413db5a5d8"
+    },
+    {
+      "id": "jumping-11",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0110.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "34859f1ca51fe56d559e09a12582f1b3e87c8a56682c1d6b78070ce5116afaad"
+    },
+    {
+      "id": "jumping-12",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0120.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "432f074580bed47c802e49ac2e0e08b00099d61710729ab3e55f6911db5f679b"
+    },
+    {
+      "id": "jumping-13",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0130.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "fd61a5037a8559bdbc9aa988a9988cb23108b6ae5300bd35f30dc93f02f492d4"
+    },
+    {
+      "id": "jumping-14",
+      "group": "MIT 사람 동작(jumping)",
+      "source": "data/MIT/obj/jumping_0000.obj",
+      "target": "data/MIT/obj/jumping_0140.obj",
+      "source_sha256": "b77a0be6144509e634adda38a5a36a3d01b06d78d2069ee30e70ab15c5df596c",
+      "target_sha256": "3a3b4ba512dd04157fd71d294049913984f9aea23c7c349d111a6e916757451a"
+    },
+    {
+      "id": "bouncing-01",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0010.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "d5233de65ddbdb7a62e7d1a9db8f83b805741bfcb5a88f9cf094d3823e49fff3"
+    },
+    {
+      "id": "bouncing-02",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0020.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "435357375ad007ed7da1b6bc3f14e8d809de93e221061fcb3bf38732bc61d1b6"
+    },
+    {
+      "id": "bouncing-03",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0030.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "3c3e45f73d91cfa58638fdfdbab66b4f3d1ec070ad831c572eb5c4d0f21226d3"
+    },
+    {
+      "id": "bouncing-04",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0040.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "4c9062b4515c720c04e7577e607e7ced6aa778651687dcfcf3b312969a5b1470"
+    },
+    {
+      "id": "bouncing-05",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0050.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "558b49b87ca35e11c4cc5524bad30320124a25ca7bd7f1b6f1792bbe21b43731"
+    },
+    {
+      "id": "bouncing-06",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0060.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "47e3057047cee8379af001af568633bcf8515a41304e7c27895c19e8415d379d"
+    },
+    {
+      "id": "bouncing-07",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0070.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "080269f717e89b0690a1c0f4b75e1405f5c8520a786f35625f56fcf8e94e54f9"
+    },
+    {
+      "id": "bouncing-08",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0080.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "196180bf47fa17601048074cb1315b1bedf848868d683d7402c62b53da81e9e4"
+    },
+    {
+      "id": "bouncing-09",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0090.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "80018f20adc2c70784c1c489735d8049ebb2f277e01a3983a6c0a2fa8997d83b"
+    },
+    {
+      "id": "bouncing-10",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0100.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "a9307342a960a832e1b4cdde6767f85f8e4044e9ab24d86a14e60f188a06f003"
+    },
+    {
+      "id": "bouncing-11",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0110.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "a1aa8b4ba807e44fd3e7e2dbc99db5021c6997357837b000b8a8489d0464f8b9"
+    },
+    {
+      "id": "bouncing-12",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0120.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "fb794a91880111ea28528647edaf9e18a43411a4c2f70d3f017b7db324532cf6"
+    },
+    {
+      "id": "bouncing-13",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0130.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "14ceaea338294732dd2055b8cbf3ae90083f9eb34e377c91a5fd55702f0fcc89"
+    },
+    {
+      "id": "bouncing-14",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0140.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "99f874d63cbc3bcecee7b7ecbdc34195397c5cba5a4dc2f0ee5f465a60fd62c2"
+    },
+    {
+      "id": "bouncing-15",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0150.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "5363795cd575bb8365f0756884ff6fa186a4ab7c88b17a3f1af6139997a68d33"
+    },
+    {
+      "id": "bouncing-16",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0160.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "4df4ba20236241d730282e27d5148d24f72fe9f1d66ef84f315d48076c249e52"
+    },
+    {
+      "id": "bouncing-17",
+      "group": "MIT 사람 동작(bouncing)",
+      "source": "data/MIT/obj/bouncing_0000.obj",
+      "target": "data/MIT/obj/bouncing_0170.obj",
+      "source_sha256": "c0916d9789a75c8be27e2629eda1d25d0c2da0a5a1a2642f77a134513121e560",
+      "target_sha256": "d3b8da25991cdaaf219605fb0e197ee04cb465890794057eac13fa7c54b2bff1"
+    },
+    {
+      "id": "handstand-01",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0010.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "fa27b38b80f11e1ec528cb2f4ce7f9db7a40844083deb9e565a96755718041ae"
+    },
+    {
+      "id": "handstand-02",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0020.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "93ade57f6fd689dd04fb7bd33627cbd3e73bf814a0803333a51e699328cc14a6"
+    },
+    {
+      "id": "handstand-03",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0030.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "ecdbf4d2f7c1d3672d7c52cdd6d1c9d1ad312e7f69268f31447455d8df918f59"
+    },
+    {
+      "id": "handstand-04",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0040.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "6ba019abae5b4fdad6164621301dc49791e14e5591a1c469ac3a22f16bed170e"
+    },
+    {
+      "id": "handstand-05",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0050.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "920a764159690b5dd4d10ae67ae2c962b83ac53099118496859f83e29d5476f3"
+    },
+    {
+      "id": "handstand-06",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0060.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "381c0683988243dda4fc3b76c2315518d4dc82686c6a899b7e3bf77863ca021a"
+    },
+    {
+      "id": "handstand-07",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0070.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "d5b90a03c01961b2a012a93d23c1b803be0c84f7c18daa571f3c32532b395243"
+    },
+    {
+      "id": "handstand-08",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0080.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "c9f2ce564c79ef8b7b389491968c0612317657f756c321a3709e16a1c7180f4d"
+    },
+    {
+      "id": "handstand-09",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0090.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "a0fdf16736815f1a58dff6b9c3c7d84f53ee1fe536687bb488b2b616ac9fb603"
+    },
+    {
+      "id": "handstand-10",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0100.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "62001fe869c9860b02a3dc9b1d561b43e205b16d0dd6b1fe0ea15cdfcf12a204"
+    },
+    {
+      "id": "handstand-11",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0110.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "f5d93bfe249ec82f10c54847c8e1a1bb7b6dbcd0e19475385e9aa79535e8dbdb"
+    },
+    {
+      "id": "handstand-12",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0120.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "7753395bf1242167596cce611b5cf7b3f652c8f973ea17e2e28ed6f8705be796"
+    },
+    {
+      "id": "handstand-13",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0130.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "7825665a79f17de7e7ef52f7a0effcd526607ac4d00aab002f301a04e91fed91"
+    },
+    {
+      "id": "handstand-14",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0140.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "8a3f2b701699a67aedde273290860f53e5bfa7788bda328242ac7de6b55e8dda"
+    },
+    {
+      "id": "handstand-15",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0150.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "ec23a5d4809ece7433be20c551e39f75f89933da9641da467bdaae74fef64298"
+    },
+    {
+      "id": "handstand-16",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0160.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "cba4bc2d2c920afc698e7896d8f9097dc33ed5f6899e5ba06001aae0934f0eb3"
+    },
+    {
+      "id": "handstand-17",
+      "group": "MIT 사람 동작(handstand)",
+      "source": "data/MIT/obj/handstand_0000.obj",
+      "target": "data/MIT/obj/handstand_0170.obj",
+      "source_sha256": "0b90f05c0f278a3d2d67cc31918f30ab917ffb4a05bba16a325bbe1f9682042e",
+      "target_sha256": "920bbdb98be227e4eb14ebabaf5fdf04959a9273be80abe0e1d50c1c82c53244"
     }
   ]
 }

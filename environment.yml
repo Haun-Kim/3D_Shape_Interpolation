@@ -2,23 +2,9 @@ name: shapeinterp
 channels:
   - conda-forge
 dependencies:
-  # Interpolation and rendering
   - python=3.12
   - numpy>=2.0
   - scipy>=1.14
-  - matplotlib>=3.8
-  - pillow>=10
-
-  # Optional sparse solver acceleration
-  - suitesparse
-  - scikit-sparse
-
-  # Dataset input and tests
-  - h5py                 # D-FAUST HDF5
+  - trimesh>=5.1,<6
+  - scikit-sparse        # CHOLMOD solver (optional; SciPy is used when missing)
   - pytest>=8
-
-  - pip
-  - pip:
-      - trimesh>=5.1,<6
-      - libigl>=2.6      # Non-rigid registration (meshinterp.correspondence)
-      - polyscope>=2.6   # Optional marker UI (requires a display)
