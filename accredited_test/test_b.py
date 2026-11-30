@@ -8,17 +8,12 @@ test_b_cases.json에 고정되어 있다.
     보간 객체 생성 시작부터 K개 프레임 계산 완료까지의 경과 시간.
     포함: 입력 검증, 변형 그래디언트, 극분해와 회전 로그, 그래디언트 연산자,
           Poisson 행렬 조립과 인수분해, t = 0, 1/(K-1), ..., 1 의 K개 프레임 계산
-    제외: 프로그램 시작과 모듈 import, 파일 읽기와 해시 확인, 입력 정렬, 결과 검사, 결과 저장
+    제외: 프로그램 시작과 모듈 import, 파일 읽기와 해시 확인, 결과 검사, 결과 저장
     측정 코드는 measure_interpolation() 한 곳이며 time.perf_counter()를 사용한다.
-
-입력 정렬
-    보간은 두 모델의 전체 방향이 정렬되어 있다는 전제에서 동작한다. 그래서 파일을 읽은 뒤
-    목표 모델을 원본에 강체 정렬(회전과 평행이동, 최소제곱)하고 나서 측정한다.
-    모양은 바뀌지 않으며, 데이터 파일 자체는 그대로 둔다.
 
 판정
     모든 측정의 T가 기준 시간 이하이고, 모든 결과가 검사(좌표가 모두 유한값,
-    첫 프레임과 끝 프레임이 원본·정렬한 목표 모델을 재현)를 통과하면 합격(PASS).
+    첫 프레임과 끝 프레임이 원본·목표 모델을 재현)를 통과하면 합격(PASS).
     --repeat N 으로 반복하면 모든 반복 측정에 같은 기준을 적용한다.
 
 종료 코드: 0 합격, 1 불합격, 2 시험 준비 오류(데이터 없음, 해시 불일치 등)
@@ -44,7 +39,6 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
 
 from meshinterp import ShapeInterpolator, __version__  # noqa: E402
-from meshinterp.alignment import align_target  # noqa: E402
 from meshinterp.io import load_mesh, write_obj_sequence  # noqa: E402
 from meshinterp.validation import validate_mesh_pair  # noqa: E402
 
@@ -90,7 +84,7 @@ def sha256(path):
 
 
 def load_case(case, vertex_range, cache):
-    """해시를 확인하고 모델 쌍을 읽은 뒤 목표를 원본에 정렬한다. 같은 파일은 한 번만 읽는다(cache)."""
+    """해시를 확인하고 모델 쌍을 읽는다. 같은 파일은 한 번만 확인하고 읽는다(cache)."""
     meshes = []
     start = time.perf_counter()
     for side in ("source", "target"):
@@ -119,8 +113,7 @@ def load_case(case, vertex_range, cache):
         raise SetupError(
             f"{case['id']}: 정점 수 {len(V0):,}개가 시험 범위 {low:,}~{high:,}개를 벗어납니다"
         )
-    V1, alignment = align_target(V0, V1)
-    return V0, V1, F, load_s, alignment.angle_degrees
+    return V0, V1, F, load_s
 
 
 def git_revision():
@@ -273,8 +266,8 @@ def main(argv=None):
     try:
         loaded, cache = [], {}
         for case in spec["cases"]:
-            V0, V1, F, load_s, angle = load_case(case, vertex_range, cache)
-            loaded.append((case, V0, V1, F, load_s, angle))
+            V0, V1, F, load_s = load_case(case, vertex_range, cache)
+            loaded.append((case, V0, V1, F, load_s))
     except SetupError as error:
         log(f"[시험 준비 오류] {error}")
         log("시험 데이터 준비 방법은 accredited_test/README.md 를 참고하세요.")
@@ -282,10 +275,6 @@ def main(argv=None):
     groups = list(dict.fromkeys(case["group"] for case, *_ in loaded))
     log(f"시험 데이터   모델 {len(cache)}개, 모델 쌍 {len(loaded)}개 ({len(groups)}개 분류)")
     log("입력 확인     SHA-256 해시, 대응 관계(같은 정점 수와 연결 구조), 정점 수 범위 확인 완료")
-    log(
-        "입력 정렬     목표 모델을 원본에 강체 정렬(회전과 평행이동, 최소제곱), "
-        f"회전 각 최대 {max(item[-1] for item in loaded):.1f}도"
-    )
     log()
 
     total = len(loaded) * args.repeat
@@ -298,7 +287,7 @@ def main(argv=None):
     log("-" * 78)
     measurements = []
     for repeat in range(args.repeat):
-        for case, V0, V1, F, load_s, angle in loaded:
+        for case, V0, V1, F, load_s in loaded:
             elapsed, sequence, backend = measure_interpolation(V0, V1, F, frames)
             check = check_result(sequence, V0, V1, frames)
             passed = elapsed <= limit and check["passed"]
@@ -313,7 +302,6 @@ def main(argv=None):
                     triangles=len(F),
                     frames=frames,
                     load_and_validate_s=load_s,
-                    alignment_rotation_deg=angle,
                     interpolation_s=elapsed,
                     solver=backend,
                     check=check,
@@ -369,8 +357,7 @@ def main(argv=None):
             vertex_range=list(vertex_range),
             endpoint_relative_tolerance=ENDPOINT_TOLERANCE,
             timed_span="ShapeInterpolator 생성(입력 검증, 변형 그래디언트, 극분해, 그래디언트 연산자, "
-            "행렬 조립과 인수분해) + K개 프레임 계산. 파일 읽기, 해시 확인, 입력 정렬, 결과 검사, 저장은 제외",
-            input_alignment="측정 전에 목표 모델을 원본에 강체 정렬(Kabsch, 회전과 평행이동, 최소제곱)",
+            "행렬 조립과 인수분해) + K개 프레임 계산. 파일 읽기, 해시 확인, 결과 검사, 저장은 제외",
         ),
         cases_file=dict(path=str(args.cases), sha256=sha256(args.cases)),
         script=dict(path=str(Path(__file__).resolve()), sha256=sha256(__file__)),

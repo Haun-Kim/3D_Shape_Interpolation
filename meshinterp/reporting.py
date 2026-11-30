@@ -31,15 +31,6 @@ def build_report(pair: MeshPair, result: InterpolationResult, options: OutputCon
         "triangles": len(pair.faces),
         "frames": len(result.frames),
         "correspondence": "Provided common vertex indexing; semantic correspondence is an input assumption",
-        "alignment": None
-        if pair.alignment is None
-        else {
-            "method": "Rigid least squares (Kabsch): target rotated and moved onto the source",
-            "rotation_degrees": pair.alignment.angle_degrees,
-            "rotation": pair.alignment.rotation.tolist(),
-            "translation": pair.alignment.translation.tolist(),
-            "note": "Target endpoint, exported target.obj and region handles use the aligned target",
-        },
         "timings_seconds": {
             "load_and_validate": result.timings.get("load_and_validate", 0.0),
             "setup": result.setup_seconds,
