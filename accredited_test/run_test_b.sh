@@ -9,6 +9,7 @@
 #
 # 종료 코드: 0 합격, 1 불합격, 2 시험 준비 오류
 set -euo pipefail
+# 인자 전달은 ${@+"$@"}로 쓴다. macOS 기본 bash 3.2는 set -u에서 인자 없는 "$@"를 오류로 처리한다.
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 IMAGE="${TEST_B_IMAGE:-meshinterp-test-b}"
@@ -57,7 +58,7 @@ docker run --rm \
   --env GIT_COMMIT="$commit" --env GIT_DIRTY="$dirty" \
   --env HOST_OS="$host_os" --env HOST_CPU="$host_cpu" --env HOST_MEMORY="$host_memory" \
   --env HOST_DOCKER="$host_docker" --env TEST_B_IMAGE_ID="$image_id" \
-  "$IMAGE" python accredited_test/test_b.py "$@"
+  "$IMAGE" python accredited_test/test_b.py ${@+"$@"}
 status=$?
 set -e
 test_seconds=$(( SECONDS - build_seconds - data_seconds ))
